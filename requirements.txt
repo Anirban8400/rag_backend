@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+openai
+chromadb
+langchain-community
+langchain-text-splitters
+requests
+pdfplumber
+numpy
